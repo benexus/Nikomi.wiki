@@ -3,7 +3,7 @@ it. This Wiki collects what helps you make sense of what it shows.
 
 ## Pages
 
-- [Common busy processes](Common-busy-processes): the processes that most often top the list, what
+- [Common busy processes](https://github.com/benexus/Nikomi/wiki/Common-busy-processes): the processes that most often top the list, what
   they are, and whether to do anything about them.
 
 ## Elsewhere
